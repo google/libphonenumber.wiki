@@ -7,7 +7,7 @@ This document explains how to depend on the Java version of libphonenumber from 
 ## Details
 
 The Java version of libphonenumber is available via the central Maven repository. Add libphonenumber as a dependency in your POM using the following information:
-```sml
+```xml
 <dependency>
 	<groupId>com.googlecode.libphonenumber</groupId>
 	<artifactId>libphonenumber</artifactId>
@@ -16,12 +16,12 @@ The Java version of libphonenumber is available via the central Maven repository
 ```
 
 You can additionally use the offline phone number geocoder by adding:
-```
-	<dependency>
-		<groupId>com.googlecode.libphonenumber</groupId>
-		<artifactId>geocoder</artifactId>
-		<version>1.7</version>
-	</dependency>
+```xml
+<dependency>
+	<groupId>com.googlecode.libphonenumber</groupId>
+	<artifactId>geocoder</artifactId>
+	<version>1.7</version>
+</dependency>
 ```
 
 New versions are released into [central Maven repository](http://repo1.maven.org/maven2/com/googlecode/libphonenumber/libphonenumber/) roughly twice a month. You are advised to always use the latest version, which contains bug fixes to the most recent phone number plan changes.
