@@ -2,10 +2,10 @@ To add libphonenumber 7.6.0 to your Android Studio Project, add these to your pr
 
 1. Enable Maven Repository in your project if it has not been done yet:
 
-`repositories {`
-    `mavenCentral()`
-`}`
-
+`repositories {`  
+    `mavenCentral()`  
+`}`  
+  
 
 2. Add this line to your Gradle File to compile the dependencies:
 
@@ -45,9 +45,9 @@ Your Gradle file should look similar to this:
   
 `dependencies {`  
     `...`  
-    `compile group: 'com.google.protobuf.nano', name: 'protobuf-javanano', version: '3.0.0-alpha-7'`
-    `...`
-`}`
-
+    `compile group: 'com.google.protobuf.nano', name: 'protobuf-javanano', version: '3.0.0-alpha-7'`  
+    `...`  
+`}`  
+  
 
 
