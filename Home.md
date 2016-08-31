@@ -12,7 +12,7 @@ repositories {
 compile group: 'com.google.protobuf.nano', name: 'protobuf-javanano', version: '3.0.0-alpha-7'
 
 
-Your Gradle file should look like similar to this:
+Your Gradle file should look similar to this:
 
 
 ...
