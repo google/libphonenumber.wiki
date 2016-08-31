@@ -34,8 +34,7 @@ Your Gradle file should look similar to this:
             `signingConfig signingConfigs.PAKAGE_NAME`  
         `}`  
     `}`  
-    `productFlavors {`  
-  
+    `productFlavors {`    
     `}`  
 `}`  
   
