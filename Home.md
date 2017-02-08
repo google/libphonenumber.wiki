@@ -1,4 +1,4 @@
-To add libphonenumber 7.6.0 to your Android Studio Project, add these to your project build.gradle file:
+To add libphonenumber 8.2.0 to your Android Studio Project, add these to your project build.gradle file:
 
 1. Enable Maven Repository in your project if it has not been done yet:
 
