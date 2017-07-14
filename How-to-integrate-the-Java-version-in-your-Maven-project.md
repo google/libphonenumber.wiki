@@ -1,5 +1,3 @@
-# How to integrate the Java version in your Maven project
-
 ## Introduction
 
 This document explains how to depend on the Java version of libphonenumber from your Maven project.
