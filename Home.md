@@ -2,7 +2,7 @@ Greetings,
 
 Thank you for using libphonenumber!
 
-**This wiki is maintained by the community, and libphonenumber's core team members do not curate the content.**
+**This wiki is by and for the community, and libphonenumber team members do not curate the content.**
 
 Please don't update this page.
 
