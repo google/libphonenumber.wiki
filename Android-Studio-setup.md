@@ -1,6 +1,3 @@
-**Note this wiki is maintained by the community, and libphonenumber's core team members do not get notifications and do not curate the content.**
-
-
 To add libphonenumber 8.2.0 to your Android Studio Project, add these to your project build.gradle file:
 
 1. Enable Maven Repository in your project if it has not been done yet:
