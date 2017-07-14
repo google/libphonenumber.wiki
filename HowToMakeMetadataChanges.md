@@ -1,3 +1,5 @@
+** Slated for deletion after content moves to source tree in https://github.com/googlei18n/libphonenumber/pull/1853 **
+
 # Introduction
 
 These steps outline how to edit the metadata for the phone number library to fix problems with validation or formatting.
