@@ -1,1 +1,0 @@
-See [our contributor guidelines](https://github.com/googlei18n/libphonenumber/blob/master/CONTRIBUTING.md).
