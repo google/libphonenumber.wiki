@@ -1,3 +1,5 @@
+** Slated for deletion after content moves to source tree in https://github.com/googlei18n/libphonenumber/pull/1853 **
+
 # How to run the Java Demo
 Shaopeng Jia, March 8th, 2011
 
