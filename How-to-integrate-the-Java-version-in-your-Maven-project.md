@@ -7,9 +7,9 @@ This document explains how to depend on the Java version of libphonenumber from 
 The Java version of libphonenumber is available via the central Maven repository. Add libphonenumber as a dependency in your POM using the following information:
 ```xml
 <dependency>
-	<groupId>com.googlecode.libphonenumber</groupId>
-	<artifactId>libphonenumber</artifactId>
-	<version>4.3</version>
+    <groupId>com.googlecode.libphonenumber</groupId>
+    <artifactId>libphonenumber</artifactId>
+    <version>8.10.2</version>
 </dependency>
 ```
 
