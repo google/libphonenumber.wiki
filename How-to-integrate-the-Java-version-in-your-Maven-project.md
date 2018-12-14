@@ -16,9 +16,9 @@ The Java version of libphonenumber is available via the central Maven repository
 You can additionally use the offline phone number geocoder by adding:
 ```xml
 <dependency>
-	<groupId>com.googlecode.libphonenumber</groupId>
-	<artifactId>geocoder</artifactId>
-	<version>1.7</version>
+    <groupId>com.googlecode.libphonenumber</groupId>
+    <artifactId>geocoder</artifactId>
+    <version>2.108</version>
 </dependency>
 ```
 
